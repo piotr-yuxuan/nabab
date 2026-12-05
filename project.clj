@@ -15,7 +15,7 @@
   :aot :all
   :profiles {:github {:github/topics ["core-async" "clojure" "async" "channels"]
                       :github/private? false}
-             :provided {:dependencies [[org.clojure/clojure "1.13.0-alpha11"]
+             :provided {:dependencies [[org.clojure/clojure "1.13.0-alpha12"]
                                        [io.confluent/kafka-avro-serializer "8.4.1"]
                                        [org.apache.avro/avro "1.12.2"]]}
              :dev {:global-vars {*warn-on-reflection* true}}}
